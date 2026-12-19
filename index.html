@@ -3,23 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>릴리즈 확인 및 파일 다운로드</title>
-<meta name="claude:search" content="A simple product portal page with sections for announcements, release notes and a file download list. Meant for users to read news and version changes and grab PDFs or installers. Clean light layout with a dark blue header, mobile friendly.">
-<link rel="stylesheet" href="style.css">
+<title>이동 중… | Centric Korea 릴리즈 확인 및 파일 다운로드</title>
+<meta http-equiv="refresh" content="0; url=https://centric-korea.github.io/">
+<link rel="canonical" href="https://centric-korea.github.io/">
+<meta name="robots" content="noindex">
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Malgun Gothic", "Apple SD Gothic Neo", sans-serif; display: flex; min-height: 100vh; margin: 0; align-items: center; justify-content: center; background: #f4f6f9; color: #1a2333; }
+  .box { background: #fff; border-radius: 12px; padding: 36px 40px; box-shadow: 0 2px 12px rgba(0,0,0,.08); text-align: center; max-width: 90vw; }
+  h1 { font-size: 20px; margin: 0 0 12px; }
+  p { margin: 8px 0; color: #4a5568; }
+  a { display: inline-block; margin-top: 16px; padding: 10px 22px; background: #0b2a5b; color: #fff; text-decoration: none; border-radius: 6px; }
+</style>
+<script>
+  window.location.replace('https://centric-korea.github.io/' + (window.location.hash || ''));
+</script>
 </head>
 <body>
-<header>
-  <div class="bar">
-    <img class="logo" src="assets/centric-logo-white.png" alt="Centric Software">
+  <div class="box">
+    <h1>새 주소로 이동 중입니다…</h1>
+    <p>릴리즈 확인 및 파일 다운로드 페이지가 <strong>centric-korea.github.io</strong>로 이전했습니다.</p>
+    <p>자동으로 이동하지 않으면 아래 버튼을 눌러 주세요.</p>
+    <a id="manual-link" href="https://centric-korea.github.io/">https://centric-korea.github.io/ 로 이동</a>
   </div>
-</header>
-<div class="hero"><div><h1>릴리즈 확인 및 파일 다운로드</h1></div></div>
-<main>
-  <div id="tabs" class="tabs"></div>
-  <section id="view"></section>
-</main>
-<footer>© 2026 Centric Software, Inc. – Confidential and proprietary. Do not copy or distribute.</footer>
-<script src="data.js"></script>
-<script src="app.js"></script>
+  <script>
+    document.getElementById('manual-link').href = 'https://centric-korea.github.io/' + (window.location.hash || '');
+  </script>
 </body>
 </html>
